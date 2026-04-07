@@ -1,0 +1,4 @@
+"""
+CRUD layer (database operations).
+"""
+
